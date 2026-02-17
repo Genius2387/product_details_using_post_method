@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Form</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Product Details Form</h1>
+
+    <form action="/product-details" method="POST">
+
+        <input type="text" name="productName" placeholder="Product Name" required>
+        <input type="text" name="brand" placeholder="Brand" required>
+        <input type="text" name="category" placeholder="Category" required>
+        <input type="number" name="price" placeholder="Price" required>
+        <input type="number" name="discount" placeholder="Discount (%)">
+        <input type="number" name="stock" placeholder="Stock Quantity">
+        <input type="text" name="color" placeholder="Color">
+        <input type="text" name="size" placeholder="Size">
+        <input type="text" name="weight" placeholder="Weight">
+        <input type="text" name="material" placeholder="Material">
+        <input type="text" name="rating" placeholder="Rating">
+        <input type="text" name="warranty" placeholder="Warranty">
+        <input type="text" name="seller" placeholder="Seller Name">
+        <input type="text" name="country" placeholder="Country of Origin">
+        
+        <textarea name="description" placeholder="Product Description"></textarea>
+
+        <button type="submit">Submit Product</button>
+
+    </form>
+</div>
+
+</body>
+</html>
